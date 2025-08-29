@@ -1,7 +1,6 @@
 # Actores Relevantes
 
 Cliente
-Sowftware de Préstamos
 
 # Diagrama de Contexto
 
