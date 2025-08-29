@@ -1,6 +1,7 @@
 # Actores Relevantes
 
-Cliente
+-Cliente
+-Software de Préstamos 
 
 # Diagrama de Contexto
 
