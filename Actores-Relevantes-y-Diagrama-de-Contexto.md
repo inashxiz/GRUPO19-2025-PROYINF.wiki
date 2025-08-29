@@ -1,8 +1,9 @@
 # Actores Relevantes
 
--Cliente
-
--Software de Préstamos 
+- Cliente que realiza la solicitud de préstamo
+- Software de Préstamos de Consumo que gestiona la solicitud 
+- Banco que realiza la transferencia del préstamo
+- Entidad Bancaria que hace el préstamo 
 
 # Diagrama de Contexto
 
