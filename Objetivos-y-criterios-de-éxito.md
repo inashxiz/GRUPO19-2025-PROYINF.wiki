@@ -43,3 +43,5 @@ Diseñar e implementar un sistema 100% digital para la gestión de préstamos de
 ### Seguridad y cumplimiento
 - Proteger los datos personales del cliente mediante el cifrado y la autenticación.
 - Cumplir normativas de protección de datos y estándares legales locales.
+
+## Criterios de Éxito
