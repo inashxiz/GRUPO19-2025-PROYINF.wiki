@@ -1,4 +1,4 @@
-# Objetivos y criterios de éxito
+# Objetivos y criterios de aceptación
 
 ## Objetivo General
 Diseñar e implementar un sistema 100% digital para la gestión de préstamos de consumo, escalable y que optimice los indicadores KPI's, reduzca el tiempo de aprobación (SLA) y que revolucione la experiencia de autoatención del cliente mediante canales web disponibles 24/7.
@@ -15,7 +15,7 @@ Diseñar e implementar un sistema 100% digital para la gestión de préstamos de
 - Mostrar las condiciones de forma clara antes de la solicitud.
 
 ### Solicitud en línea
-- Capturar antecedenttes del cliente mediante formularios digitales y carga de documentos por fotografías. 
+- Capturar antecedentes del cliente mediante formularios digitales. 
 - Incorporar validación automática de reglas de admisibilidad para filtrar solicitudes inválidas.
 
 ### Evaluación de riesgo
@@ -45,3 +45,47 @@ Diseñar e implementar un sistema 100% digital para la gestión de préstamos de
 - Cumplir normativas de protección de datos y estándares legales locales.
 
 ## Criterios de Éxito
+
+### Campaña digital
+-El sistema debe permitir cargar y ejecutar modelos de scoring que permitan preseleccionar clientes.
+-Se deben poder enviar notificaciones via medios digitales (email, whatsapp, sms, etc) a por lo menos un 80% de los clientes preseleccionados en un plazo de 48 horas.
+
+### Simulación de crédito
+-El simulador debe cargar los resultados en un tiempo no mayor a 5 segundos
+-Debe permitir ajustar en tiempo real el monto y el plazo, calculando inmediatamente el nuevo valor de las cuotas a pagar y la tasa de interés correspondiente.
+-Debe validar que los datos ingresados se encuentran dentro de rangos predefinidos y mostrados al usuario (ej: monto mínimo y máximo, cantidad de cuotas, fecha del primer pago).
+
+### Solicitud en línea
+-El formulario debe ser capaz de capturar y validar datos personales (rut, email, teléfono, etc.) en tiempo real.
+-Las solicitudes inválidas deben rechazarse automáticamente e informar al usuario por medio de la misma página.
+
+### Evaluación de riesgo
+-El sistema debe consultar a las fuentes en un tiempo no mayor a 10 segundos.
+-El modelo de scoring debe entregar un puntaje automáticamente, y una decisión basada en este, según las políticas definidas.
+-Los casos que requieran revision manual (por ejemplo, casos borde) deben ser menos del 20% del total.
+
+### Firma de documentos
+-Los documentos deben generarse de manera automática, con los datos del cliente y condiciones del contrato.
+-La firma digital debe validarse mediante Clave Unica o biometría facial, en un plazo menor a 5 minutos en el caso de la biometría facial.
+-Todos los documentos necesarios deben almacenarse digitalmente y ser enviados de manera automática al cliente por medio de email.
+-Cada documento debe contar con un identificador único que valide su vericidad.
+
+### Desembolso
+-Todos los préstamos aprobados deben transferirse la cuenta indicada por el cliente en un plazo menor a 10 minutos tras terminado el trámite.
+-El sistema debe enviar una confirmación al cliente al momento de realizarse la transferencia de los fondos.
+
+### Cobranza digital
+-El sistema debe enviar automáticamente un mínimo de 3 recordatorios de pago (en caso de no estar ya realizado), por ejemplo, la semana anterior, el día anterior, y el día del vencimiento de la cuota.
+-Debe enviarse automáticamente un aviso de atraso 1 día luego de la fecha de vencimiento.
+
+### Pago de cuotas
+-El cliente debe ser capaz de pagar por medios digitales como Webpay o Transbank
+-Los pagos deben procesarse en tiempo real y el saldo pendiente debe verse actualizado inmediatamente tras realizado un pago.
+-El sistema debe enviar automáticamente un comprobante de pago por medio de email.
+
+### Seguridad y cumplimiento
+-Todos los datos personales deben estar cifrados en tránsito y reposo, y en cumplimiento con las leyes aplicables.
+-El sistema debe requerir autenticación via clave o biometría para acceder a información personal sensible.
+-Todo acceso o modificación de datos debe quedar registrada en un log. 
+
+
