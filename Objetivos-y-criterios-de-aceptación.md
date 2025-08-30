@@ -70,6 +70,11 @@ Diseñar e implementar un sistema 100% digital para la gestión de préstamos de
 - Todos los documentos necesarios deben almacenarse digitalmente y ser enviados de manera automática al cliente por medio de email.
 - Cada documento debe contar con un identificador único que valide su vericidad.
 
+### Activación de préstamos
+- El prestamó deberá activarse solo si se verifica toda la evidencia otorgada por el cliente en las etapas previas.
+- El sistema debe registrar automáticamente la operación, sin niguna intervención manual.
+- El registro debe tardar no más de un minuto después de firmados los documentos por el cliente.
+
 ### Desembolso
 - Todos los préstamos aprobados deben transferirse la cuenta indicada por el cliente en un plazo menor a 10 minutos tras terminado el trámite.
 - El sistema debe enviar una confirmación al cliente al momento de realizarse la transferencia de los fondos.
