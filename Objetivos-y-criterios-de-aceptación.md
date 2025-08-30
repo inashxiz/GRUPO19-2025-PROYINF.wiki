@@ -68,7 +68,7 @@ Diseñar e implementar un sistema 100% digital para la gestión de préstamos de
 - Los documentos deben generarse de manera automática, con los datos del cliente y condiciones del contrato.
 - La firma digital debe validarse mediante Clave Unica o biometría facial, en un plazo menor a 5 minutos en el caso de la biometría facial.
 - Todos los documentos necesarios deben almacenarse digitalmente y ser enviados de manera automática al cliente por medio de email.
-- Cada documento debe contar con un identificador único que valide su vericidad.
+- Cada documento debe contar con un identificador único que valide su veracidad.
 
 ### Activación de préstamos
 - El prestamó deberá activarse solo si se verifica toda la evidencia otorgada por el cliente en las etapas previas.
