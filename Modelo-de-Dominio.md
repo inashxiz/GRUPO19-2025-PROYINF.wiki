@@ -1,3 +1,3 @@
 # Modelo de Dominio
 
-<img width="1700" height="600" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/0c0f9f90-2ee0-42fe-8351-32a144ddcf10" />
+<img width="1700" height="800" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/c0282bcf-a34b-4560-ab61-aaf93aa3ca09" />
