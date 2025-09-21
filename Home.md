@@ -2,7 +2,7 @@
 
 Los elementos trabajados son los siguientes:
 
-* [Objetivos y criterios de éxito](objetivos-y-criterios-de-éxito)
+* [Objetivos y criterios de aceptación](objetivos-y-criterios-de-aceptacion)
 * [Actores Relevantes y Diagrama de Contexto](actores-relevantes-y-diagrama-de-contexto)
 * [Modelo de Dominio](modelo-de-dominio)
 * [Diagramas de Secuencia](diagramas-de-secuencia)
