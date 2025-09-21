@@ -71,7 +71,7 @@ Diseñar e implementar un sistema 100% digital para la gestión de préstamos de
 - Cada documento debe contar con un identificador único que valide su veracidad.
 
 ### Activación de préstamos
-- El prestamó deberá activarse solo si se verifica toda la evidencia otorgada por el cliente en las etapas previas.
+- El préstamo deberá activarse solo si se verifica toda la evidencia otorgada por el cliente en las etapas previas.
 - El sistema debe registrar automáticamente la operación, sin niguna intervención manual.
 - El registro debe tardar no más de un minuto después de firmados los documentos por el cliente.
 
