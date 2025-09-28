@@ -12,4 +12,4 @@
 
 ## **4. Desembolso del Préstamo**
 
-<img width="1700" height="700" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/824d0fd7-3ad2-4e0b-b18b-79e316d8b6ec" />
+<img width="1700" height="600" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/824d0fd7-3ad2-4e0b-b18b-79e316d8b6ec" />
