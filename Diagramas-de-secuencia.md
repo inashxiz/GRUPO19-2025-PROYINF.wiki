@@ -17,3 +17,5 @@ Una vez el préstamo está vigente, el cliente puede empezar a pagar las cuotas 
 Cuando el banco asociado al cliente recibe la notificación de la solicitud de préstamo, su sistema crea la orden de desembolso y prepara el monto para hacer la transferencia. La transferencia puede ser aceptada, en cuyo caso el préstamo se hace vigente y se notifica al cliente, o rechazada.
 
 <img width="1700" height="600" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/824d0fd7-3ad2-4e0b-b18b-79e316d8b6ec" />
+
+## **5. HU:005 Solicitud de Préstamo**
