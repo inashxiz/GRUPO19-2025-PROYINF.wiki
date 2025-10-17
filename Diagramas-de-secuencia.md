@@ -19,3 +19,6 @@ Cuando el banco asociado al cliente recibe la notificación de la solicitud de p
 <img width="1700" height="600" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/824d0fd7-3ad2-4e0b-b18b-79e316d8b6ec" />
 
 ## **5. HU:005 Solicitud de Préstamo**
+Cuando el cliente ha ingresado los datos en el formulario de la simulación y los envía, se gatilla un proceso de validación de campos. Si los datos ingresados son válidos, el sistema hace los cálculos de la tasa mensual, CAE, CTC y monto de cuota mensual y los despliega en la interfaz. El cliente tiene la opción de guardar los resultados de la simulación, cargar una previa simulación que haya guardado, o usar la simulación actual para formalizar la solicitud de crédito. En caso de que los datos no sean válidos, el sistema despliega un mensaje de error y espera a que el cliente vuelva a enviar un formulario.
+
+<img width="1700" height="1500" alt="Diagrama en blanco(1)" src="https://github.com/user-attachments/assets/dd2127ee-3559-4244-8f42-799172e346b1" />
