@@ -7,3 +7,4 @@ Los elementos trabajados son los siguientes:
 * [Modelo de Dominio](modelo-de-dominio)
 * [Diagramas de Secuencia](diagramas-de-secuencia)
 * [Evidencia de Código](evidencia-de-código)
+* [Prototipo y video](Prototipo-y-video)
