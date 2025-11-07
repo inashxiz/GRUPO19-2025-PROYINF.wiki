@@ -22,3 +22,9 @@ Cuando el banco asociado al cliente recibe la notificación de la solicitud de p
 Cuando el cliente ha ingresado los datos en el formulario de la simulación y los envía, se gatilla un proceso de validación de campos. Si los datos ingresados son válidos, el sistema hace los cálculos de la tasa mensual, CAE, CTC y monto de cuota mensual y los despliega en la interfaz. El cliente tiene la opción de guardar los resultados de la simulación, cargar una previa simulación que haya guardado, o usar la simulación actual para formalizar la solicitud de crédito. En caso de que los datos no sean válidos, el sistema despliega un mensaje de error y espera a que el cliente vuelva a enviar un formulario.
 
 <img width="1700" height="1500" alt="Diagrama en blanco(1)" src="https://github.com/user-attachments/assets/dd2127ee-3559-4244-8f42-799172e346b1" />
+
+## **6. HU:006 Gestión de Deudas**
+Cuando el cliente intenta pagar una o más cuotas de su deuda activa, se gatilla el proceso de validación de pago, para después actualizar los datos de dicha deuda, como cuotas restantes y fechas de vencimiento, y notificar al cliente del pago exitoso. Si el pago es inválido, se aborta la actualización de la cuota y se notifica al cliente del pago fallido.
+Notar que si el cliente tiene una cuota vencida, el Gestor de Deudas calcula cargos adicionales e intereses que serán aplicados en su próximo pago y guarda esa información. En caso de que el cliente haya pagado la última cuota de la deuda, esta se marca como completada.
+
+<img width="1692" height="2041" alt="Diagrama en blanco(1)" src="https://github.com/user-attachments/assets/3ebd80db-54fb-4213-8347-6b02f434dcf3" />
