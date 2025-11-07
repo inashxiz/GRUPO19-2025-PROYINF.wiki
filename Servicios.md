@@ -54,14 +54,14 @@ npm install @docuseal/api
 * role (string): Debe coincidir con un rol en la plantilla
 - Case-sensitive. Debe ser un match exacto.
 * email (string)
+
 * phone (string, opcional)
 - Puede usarse en lugar del correo si send_sms == true
-
-*name (string, opcional):
+* name (string, opcional):
 - Si no se provee, Docuseal pedirá al remitente ingresarlo.
 *fields (array, opcional): Campos pre-llenados para este remitente.
-- Cada field contiene:
-* name: nombre del campo
-* default_value: Valor que tomará el campo
-* readonly (bool): Hace que el campo no sea editable
+* Cada field contiene:
+- name: nombre del campo
+- default_value: Valor que tomará el campo
+- readonly (bool): Hace que el campo no sea editable
 * 
