@@ -115,17 +115,21 @@ PUT https://api.docuseal.com/submitters/{id}
 ## Ejemplo de solicitud de firma:
 
 const docuseal = require("@docuseal/api");
-docuseal.configure({ key: "API_KEY" }); //ya hecho en los primeros pasos
+
+// Configure API key
+docuseal.configure({
+  key: "API_KEY",
+});
 
 const submission = await docuseal.createSubmission({
-    template_id: 1000001,
-    send_email: true,
-    submitters: [
-        {
-        role: "First Party",
-        email: "john.doe@example.com"
-        }
-    ]
+  template_id: 1000001,
+  send_email: true,
+  submitters: [
+    {
+      role: "First Party",
+      email: "john.doe@example.com",
+    },
+  ],
 });
 
 console.log("Submission created:", submission.id);
