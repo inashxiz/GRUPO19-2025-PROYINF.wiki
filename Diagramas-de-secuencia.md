@@ -27,4 +27,4 @@ Cuando el cliente ha ingresado los datos en el formulario de la simulación y lo
 Cuando el cliente intenta pagar una o más cuotas de su deuda activa, se gatilla el proceso de validación de pago, para después actualizar los datos de dicha deuda, como cuotas restantes y fechas de vencimiento, y notificar al cliente del pago exitoso. Si el pago es inválido, se aborta la actualización de la cuota y se notifica al cliente del pago fallido.
 Notar que si el cliente tiene una cuota vencida, el Gestor de Deudas calcula cargos adicionales e intereses que serán aplicados en su próximo pago y guarda esa información. En caso de que el cliente haya pagado la última cuota de la deuda, esta se marca como completada.
 
-<img width="1692" height="2041" alt="Diagrama en blanco(1)" src="https://github.com/user-attachments/assets/3ebd80db-54fb-4213-8347-6b02f434dcf3" />
+<img width="1692" height="1700" alt="Diagrama en blanco(1)" src="https://github.com/user-attachments/assets/3ebd80db-54fb-4213-8347-6b02f434dcf3" />
