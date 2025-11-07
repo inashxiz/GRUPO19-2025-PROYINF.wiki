@@ -113,8 +113,7 @@ GET https://api.docuseal.com/submitters/{id}
 PUT https://api.docuseal.com/submitters/{id}
 
 ## Ejemplo de solicitud de firma:
-`
-const docuseal = require("@docuseal/api");
+`const docuseal = require("@docuseal/api");
 docuseal.configure({ key: "API_KEY" }); //ya hecho en los primeros pasos
 
 const submission = await docuseal.createSubmission({
@@ -129,5 +128,4 @@ const submission = await docuseal.createSubmission({
 });
 
 console.log("Submission created:", submission.id);
-console.log("Signing URL:", submission.submitters[0].url);
-`
+console.log("Signing URL:", submission.submitters[0].url);`
