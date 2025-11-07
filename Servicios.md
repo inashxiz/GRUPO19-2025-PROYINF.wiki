@@ -50,7 +50,7 @@ npm install @docuseal/api
 
 * submitters(array): Lista de personas que deben firmar el documento.
   - Mínimo de 1, máximo depende de la plantilla utilizada. (en nuestro caso, siempre será 1)
-#### Cada submitter tiene:
+* Cada submitter tiene:
 * role (string): Debe coincidir con un rol en la plantilla
 - Case-sensitive. Debe ser un match exacto.
 * email (string)
