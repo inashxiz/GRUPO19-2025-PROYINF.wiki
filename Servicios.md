@@ -37,7 +37,7 @@ npm install @docuseal/api
 
 ### Crear entrega a partir de una plantilla
 
- POST https://api.docuseal.com/submissions
+POST https://api.docuseal.com/submissions
 - Endpoint principal para crear solicitudes de firma. Al hacer esta llamada, Docuseal:
 1. Crea una nueva instancia de petición de firma en base a una plantilla existente.
 2. Crea un link único para que la persona firme (o múltiples links, uno por cada persona, en caso de requerir múltiples firmas).
@@ -64,4 +64,70 @@ npm install @docuseal/api
 - name: nombre del campo
 - default_value: Valor que tomará el campo
 - readonly (bool): Hace que el campo no sea editable
-* 
+
+#### Respuesta
+Devuelve un objeto **submission** con:
+* id
+* status
+* submitters
+* template_id
+* timestamps
+
+### Listar submissions
+GET https://api.docuseal.com/submissions
+
+### Obtener detalles
+GET https://api.docuseal.com/submissions/{id}
+
+### Documentos de la entrega
+GET https://api.docuseal.com/submissions/{id}/documents
+
+### Listar plantillas
+GET https://api.docuseal.com/templates
+
+### Obtener plantillas
+GET https://api.docuseal.com/templates/{id}
+
+### Archivar una plantilla 
+DELETE https://api.docuseal.com/templates/{id}
+
+### Crear plantilla a partir de un documento
+POST https://api.docuseal.com/templates/<documentType>
+donde documentType puede ser:
+* pdf
+* docx
+* html
+
+#### Parámetros
+* name
+* documents
+* fields
+
+### Listar remitentes
+GET https://api.docuseal.com/submitters
+
+#### Obtener un remitente
+GET https://api.docuseal.com/submitters/{id}
+
+#### Actualizar un remitente
+PUT https://api.docuseal.com/submitters/{id}
+
+## Ejemplo de solicitud de firma:
+`
+const docuseal = require("@docuseal/api");
+docuseal.configure({ key: "API_KEY" }); //ya hecho en los primeros pasos
+
+const submission = await docuseal.createSubmission({
+  template_id: 1000001,
+  send_email: true,
+  submitters: [
+    {
+      role: "First Party",
+      email: "john.doe@example.com"
+    }
+  ]
+});
+
+console.log("Submission created:", submission.id);
+console.log("Signing URL:", submission.submitters[0].url);
+`
