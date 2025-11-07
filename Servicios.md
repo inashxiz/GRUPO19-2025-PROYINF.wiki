@@ -13,7 +13,7 @@ npm install @docuseal/api
 `const docuseal = require("@docuseal/api");
  docuseal.configure({ key: "your_api_key_here" });` //llave obtenida en los requisitos
 
-## Core Concepts
+## Conceptos Clave
 
  ### Plantillas
 - documentos pre-diseñados con campos pre definidos para firmar 
