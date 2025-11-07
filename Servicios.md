@@ -111,26 +111,3 @@ GET https://api.docuseal.com/submitters/{id}
 
 #### Actualizar un remitente
 PUT https://api.docuseal.com/submitters/{id}
-
-## Ejemplo de solicitud de firma:
-
-const docuseal = require("@docuseal/api");
-
-// Configure API key
-docuseal.configure({
-  key: "API_KEY",
-});
-
-const submission = await docuseal.createSubmission({
-  template_id: 1000001,
-  send_email: true,
-  submitters: [
-    {
-      role: "First Party",
-      email: "john.doe@example.com",
-    },
-  ],
-});
-
-console.log("Submission created:", submission.id);
-console.log("Signing URL:", submission.submitters[0].url);
