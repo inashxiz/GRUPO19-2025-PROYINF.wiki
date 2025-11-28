@@ -28,3 +28,9 @@ Cuando el cliente intenta pagar una o más cuotas de su deuda activa, se gatilla
 Notar que si el cliente tiene una cuota vencida, el Gestor de Deudas calcula cargos adicionales e intereses que serán aplicados en su próximo pago y guarda esa información. En caso de que el cliente haya pagado la última cuota de la deuda, esta se marca como completada.
 
 <img width="1692" height="1700" alt="Diagrama en blanco(1)" src="https://github.com/user-attachments/assets/3ebd80db-54fb-4213-8347-6b02f434dcf3" />
+
+## **7. HU:007 Generación de Contrato**
+Cuando el cliente quiere formalizar su solicitud de crédito, se gatilla el proceso de generación de contrato. El contrato es prellenado por el sistema con los datos necesarios del cliente y el detalle de la solicitud correspondiente, para después ser desplegada en pantalla para que el cliente pueda firmar.
+
+<img width="1451" height="1089" alt="Diagrama en blanco(2)" src="https://github.com/user-attachments/assets/39297733-0d13-4c90-a225-69e0377e040f" />
+
