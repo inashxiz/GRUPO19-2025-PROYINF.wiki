@@ -11,7 +11,7 @@ Los aspectos logrados según los objetivos y criterios de éxito planteados al i
 - [ ] Las solicitudes inválidas deben rechazarse automáticamente e informar al usuario por medio de la misma página.
 
 <p align="center">
-<img width="636" height="210" alt="image" src="https://github.com/user-attachments/assets/e3dd2409-36ce-42bc-bdea-741246f09963"/>
+<img width="636" height="230" alt="image" src="https://github.com/user-attachments/assets/eb8312f7-933f-4fff-8eb4-13310bb38c21" />
 </p>
 
 ## ¿Fue un éxito el proyecto?
