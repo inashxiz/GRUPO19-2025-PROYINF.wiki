@@ -1,6 +1,6 @@
 Se priorizan las siguientes alphas del proyecto 
 
-* Team 
+# Team 
 Es la prioridad número uno porque el diagnóstico indica una reestructuración que ha dejado al equipo sin liderazgo ni reglas claras. Sin un equipo formado, es imposible avanzar de manera coherente en las demás áreas.
 
 >Medidas operacionales: 
