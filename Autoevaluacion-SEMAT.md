@@ -9,3 +9,5 @@
 # Stakeholders
 <img width="1280" height="600" alt="Slide3" src="https://github.com/user-attachments/assets/5809317a-f522-48ad-a3b5-c6deb3757cac" />
 
+# Software System
+<img width="1280" height="600" alt="Slide4" src="https://github.com/user-attachments/assets/bc01d057-6677-438d-b254-404ea7f4ca3d" />
