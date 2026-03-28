@@ -19,9 +19,9 @@ Adicionalmente, al no tener un desarrollo suficiente como para poder hacer todas
 > Posteriormente a los próximos sprint de desarrollo de las funcionalidades faltantes, revisar si se ha de adicionar nuevos requistos.
 
 # Software System
-El sistema no tiene conexión entre los procesos, las HU por los momentos funcionan por separado.
+El sistema no tiene conexión entre las vistas, las HU por el momento funcionan de manera separada.
 
 >Medidas operacionales: 
 > Integración Funcional, unificar las interfaces actuales para que el usuario pueda completar un flujo real, desde login hasta el pago del crédito.
 
-> Ejecución de Pruebas de Integración, probar que el sistema realmente los cumpla en el entorno de pruebas.
+> Ejecución de Pruebas de Integración, probar que el sistema realmente cumpla las HU en el entorno de pruebas.
