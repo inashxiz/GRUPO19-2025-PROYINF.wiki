@@ -15,7 +15,7 @@ Adicionalmente, al no tener un desarrollo suficiente como para poder hacer todas
 
 >Medidas operacionales: 
 > Priorización, decidir cuáles de esas HU escritas son obligatorias para el MVP y cuáles pueden quedar para una fase posterior.
-> Previo a nuevos sprint de desarrollo despues de avanzar con el desarrollo de las funcionalidades, revisar que requistos se adicionan.
+> Posteriormente a los próximos sprint de desarrollo de las funcionalidades faltantes, revisar si se ha de adicionar nuevos requistos.
 
 # Software System
 El sistema no tiene conexión entre los procesos, las HU por los momentos funcionan por separado.
