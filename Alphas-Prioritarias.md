@@ -18,7 +18,7 @@ Adicionalmente, al no tener un desarrollo suficiente como para poder hacer todas
 
 > Priorización, decidir cuáles de esas HU escritas son obligatorias para el MVP y cuáles pueden quedar para una fase posterior.
 
-> Posteriormente a los próximos sprint de desarrollo de las funcionalidades faltantes, revisar si se ha de adicionar nuevos requistos.
+> Posterior a los próximos sprint de desarrollo de las funcionalidades faltantes, revisar si se han de adicionar nuevos requistos.
 
 # Software System
 El sistema no tiene conexión entre las vistas, las HU por el momento funcionan de manera separada.
