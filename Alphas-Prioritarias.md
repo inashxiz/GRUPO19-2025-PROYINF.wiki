@@ -14,6 +14,7 @@ El sistema se encuentra en proceso de ser un MVP, aún no se desarrollan todas l
 Adicionalmente, al no tener un desarrollo suficiente como para poder hacer todas las pruebas, no se puede validar si se han de agregar nuevos requerimientos al modelo actual.
 
 >Medidas operacionales: 
+
 > Priorización, decidir cuáles de esas HU escritas son obligatorias para el MVP y cuáles pueden quedar para una fase posterior.
 > Posteriormente a los próximos sprint de desarrollo de las funcionalidades faltantes, revisar si se ha de adicionar nuevos requistos.
 
