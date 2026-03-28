@@ -20,4 +20,5 @@ El sistema no tiene conexión entre los procesos, las HU por los momentos funcio
 
 >Medidas operacionales: 
 > Integración Funcional, unificar las interfaces actuales para que el usuario pueda completar un flujo real, desde login hasta el pago del crédito.
+
 > Ejecución de Pruebas de Integración, probar que el sistema realmente los cumpla en el entorno de pruebas.
