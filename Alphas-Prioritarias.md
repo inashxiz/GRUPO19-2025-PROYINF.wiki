@@ -9,5 +9,5 @@ Es la prioridad número uno porque el diagnóstico indica una reestructuración 
 Definir responsibilidades para cada integrante
 
 
-* Requirements
-* Software System
+# Requirements
+# Software System
