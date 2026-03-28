@@ -11,7 +11,7 @@
 
 
 # Software System
-<img width="1280" height="500" alt="Analisis Semat RESPALDO FOTOS" src="https://github.com/user-attachments/assets/13d4f5cb-d734-4efd-8f97-8fa92592805d" />
+<img width="1280" height="600" alt="Analisis Semat RESPALDO FOTOS" src="https://github.com/user-attachments/assets/aa89c31d-c31e-46d2-891c-2ad9b1041107" />
 
 
 # Team
