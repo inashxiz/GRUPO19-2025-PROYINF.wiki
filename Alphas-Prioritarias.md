@@ -6,6 +6,7 @@ Es la prioridad número uno porque el diagnóstico indica una reestructuración 
 >Medidas operacionales: 
 
 > Definir el Modelo de Liderazgo, realizar una sesión de equipo para elegir formalmente un líder y establecer cómo se tomarán las decisiones. 
+
 > Definir responsibilidades para cada integrante
 
 
@@ -16,12 +17,14 @@ Adicionalmente, al no tener un desarrollo suficiente como para poder hacer todas
 >Medidas operacionales: 
 
 > Priorización, decidir cuáles de esas HU escritas son obligatorias para el MVP y cuáles pueden quedar para una fase posterior.
+
 > Posteriormente a los próximos sprint de desarrollo de las funcionalidades faltantes, revisar si se ha de adicionar nuevos requistos.
 
 # Software System
 El sistema no tiene conexión entre las vistas, las HU por el momento funcionan de manera separada.
 
 >Medidas operacionales: 
+
 > Integración Funcional, unificar las interfaces actuales para que el usuario pueda completar un flujo real, desde login hasta el pago del crédito.
 
 > Ejecución de Pruebas de Integración, probar que el sistema realmente cumpla las HU en el entorno de pruebas.
