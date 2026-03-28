@@ -11,4 +11,4 @@ Los elementos trabajados son los siguientes:
 * [Servicios](servicios)
 * [Resultados Finales](resultados-finales)
 * [Revisión Historias de Usuario](Revisión-Historias-de-Usuario)
-* [Autoevaluacion del estado del proyecto SEMAT] (Autoevaluacion-SEMAT)
+* [Autoevaluacion del estado del proyecto SEMAT](Autoevaluacion-SEMAT)
