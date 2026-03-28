@@ -10,7 +10,7 @@ Es la prioridad número uno porque el diagnóstico indica una reestructuración 
 
 
 # Requirements
-El sistema se encuentra en proceso de ser un MVP pero aún no se encuentran construidas todas las Historias de Usuario (HU), lo que no bloquea el avance.
+El sistema se encuentra en proceso de ser un MVP pero aún no se desarrollan todas las Historias de Usuario (HU), lo que bloquea el avance.
 
 >Medidas operacionales: 
 > Priorización, decidir cuáles de esas HU escritas son obligatorias para el MVP y cuáles pueden quedar para una fase posterior.
