@@ -1,7 +1,9 @@
-# Wiki Grupo 19
+# Wiki Grupo 13
 
 Los elementos trabajados son los siguientes:
 
+---
+# Análisis y Diseño de Software
 * [Objetivos y criterios de aceptación](objetivos-y-criterios-de-aceptación)
 * [Actores Relevantes y Diagrama de Contexto](actores-relevantes-y-diagrama-de-contexto)
 * [Modelo de Dominio](modelo-de-dominio)
@@ -11,4 +13,7 @@ Los elementos trabajados son los siguientes:
 * [Servicios](servicios)
 * [Resultados Finales](resultados-finales)
 * [Revisión Historias de Usuario](Revisión-Historias-de-Usuario)
+
+---
+# Ingeniería de Software
 * [Autoevaluacion del estado del proyecto SEMAT](Autoevaluacion-SEMAT)
