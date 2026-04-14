@@ -18,3 +18,4 @@ Los elementos trabajados son los siguientes:
 # Ingeniería de Software
 * [Autoevaluacion del estado del proyecto SEMAT](Autoevaluacion-SEMAT)
 * [Tablero de Alcance del Producto](Tablero-de-Alcance-del-Producto)
+* [Diagramas de Secuencia Actualizados](Diagramas-de-Secuencia-Actualizados)
