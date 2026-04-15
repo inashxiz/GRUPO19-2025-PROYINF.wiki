@@ -7,6 +7,10 @@ Tras iniciar sesión, si el cliente entra a la vista de simulación de créditos
 ## 2. HU009: Subida de Documentos
 
 ## 3. HU010: Verificación de Autenticidad de Documentos
+Cuando un documento es guardado en la base de datos, se gatilla el proceso de verificación, en el que se hace un chequeo de los datos del documento para determinar si son verídicos o no. En caso de serlo, se marca el documento en la base de datos como "válido" y se devuelve al administrador de documentos un visto bueno. En caso contrario, se marca el documento en la base de datos como "inválido" y se devuelve al administrador de documentos el rechazo del documento.
+<p align="center">
+<img width="665" height="543" alt="image" src="https://github.com/user-attachments/assets/9890428a-c77e-4b0d-ab7b-b198f74443f9"/>
+</p>
 
 ## 4. HU011: Modificación de Crédito Sugerido
 
