@@ -15,6 +15,9 @@ Cuando un documento es guardado en la base de datos, se gatilla el proceso de ve
 </p>
 
 ## 4. HU011: Modificación de Crédito Sugerido
+Cuando el cliente modifica algún parámetro del crédito sugerido en la simulación, se verifica si la modificación es válida considerando los datos financieros del cliente, es decir, si dicha modificación es asequible o no. En caso de serlo, se recalcula el nuevo crédito sugerido considerando la modificación y se le retorna el cliente. En caso contrario, se notifica al cliente que su modificación fue rechazada.
+
+<img width="1176" height="721" alt="image" src="https://github.com/user-attachments/assets/b9cbd01d-31ff-46e5-870c-84f816993614" />
 
 ## 5. HU012: Extracción de Datos
 Cuando un documento válido es proporcionado, se realiza el proceso de extracción de datos. Si todos los datos fueron extraídos correctamente, se guardan en la base de datos y el proceso finaliza. Si faltan datos o no es posible extraerlos del documento, se requiere que el usuario los introduzca manualmente.
