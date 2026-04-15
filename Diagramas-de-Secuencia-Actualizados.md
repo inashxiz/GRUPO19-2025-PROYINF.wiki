@@ -17,3 +17,5 @@ Cuando un documento es guardado en la base de datos, se gatilla el proceso de ve
 ## 4. HU011: Modificación de Crédito Sugerido
 
 ## 5. HU012: Extracción de Datos
+Cuando un documento válido es proporcionado, se realiza el proceso de extracción de datos. Si todos los datos fueron extraídos correctamente, se guardan en la base de datos y el proceso finaliza. Si faltan datos o no es posible extraerlos del documento, se requiere que el usuario los introduzca manualmente.
+<img width="1237" height="949" alt="image" src="https://github.com/user-attachments/assets/f555eadf-f1c9-4e2b-8aee-dd8c2cf42cc1" />
