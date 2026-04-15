@@ -5,6 +5,8 @@ Tras iniciar sesión, si el cliente entra a la vista de simulación de créditos
 
 
 ## 2. HU009: Subida de Documentos
+Al momento de subir archivos, se verifica que estos estén en formato PDF. De ser así, se guardan en la base de datos para su posterior uso. En caso contrario, se devuelve un mensaje de error al usuario.
+<img width="1593" height="984" alt="image" src="https://github.com/user-attachments/assets/ef397fe8-dcf1-470f-9f59-b070dcd8aa12" />
 
 ## 3. HU010: Verificación de Autenticidad de Documentos
 Cuando un documento es guardado en la base de datos, se gatilla el proceso de verificación, en el que se hace un chequeo de los datos del documento para determinar si son verídicos o no. En caso de serlo, se marca el documento en la base de datos como "válido" y se devuelve al administrador de documentos un visto bueno. En caso contrario, se marca el documento en la base de datos como "inválido" y se devuelve al administrador de documentos el rechazo del documento.
