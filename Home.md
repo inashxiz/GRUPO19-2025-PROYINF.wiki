@@ -20,3 +20,4 @@ Los elementos trabajados son los siguientes:
 * [Alphas Prioritarias](Alphas-Prioritarias)
 * [Tablero de Alcance del Producto](Tablero-de-Alcance-del-Producto)
 * [Diagramas de Secuencia Actualizados](Diagramas-de-Secuencia-Actualizados)
+* [Diagrama de Contexto Actualizado](Diagrama-de-Contexto-Actualizado)
