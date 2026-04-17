@@ -21,3 +21,4 @@ Los elementos trabajados son los siguientes:
 * [Tablero de Alcance del Producto](Tablero-de-Alcance-del-Producto)
 * [Diagramas de Secuencia Actualizados](Diagramas-de-Secuencia-Actualizados)
 * [Diagrama de Contexto Actualizado](Diagrama-de-Contexto-Actualizado)
+* [Modelo de Dominio Actualizado](Modelo-de-Dominio-Actualizado)
