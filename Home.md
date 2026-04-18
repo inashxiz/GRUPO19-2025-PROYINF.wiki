@@ -19,7 +19,8 @@ Los elementos trabajados son los siguientes:
 * [Autoevaluacion del estado del proyecto SEMAT](Autoevaluacion-SEMAT)
 * [Alphas Prioritarias](Alphas-Prioritarias)
 * [Tablero de Alcance del Producto](Tablero-de-Alcance-del-Producto)
+* [Escala Story Points HU's](Escala-Story-Points-HU's)
 * [Diagramas de Secuencia Actualizados](Diagramas-de-Secuencia-Actualizados)
 * [Diagrama de Contexto Actualizado](Diagrama-de-Contexto-Actualizado)
 * [Modelo de Dominio Actualizado](Modelo-de-Dominio-Actualizado)
-* [Escala Story Points HU's](Escala-Story-Points-HU's)
+
