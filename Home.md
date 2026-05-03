@@ -24,4 +24,5 @@ Los elementos trabajados son los siguientes:
 * [Diagrama de Contexto Actualizado](Diagrama-de-Contexto-Actualizado)
 * [Modelo de Dominio Actualizado](Modelo-de-Dominio-Actualizado)
 * [Planning Poker 2da HU](Planning-Poker-2da-HU)
+* [División de Tareas: HU011](División-de-Tareas:-HU011)
 
