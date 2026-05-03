@@ -23,4 +23,5 @@ Los elementos trabajados son los siguientes:
 * [Diagramas de Secuencia Actualizados](Diagramas-de-Secuencia-Actualizados)
 * [Diagrama de Contexto Actualizado](Diagrama-de-Contexto-Actualizado)
 * [Modelo de Dominio Actualizado](Modelo-de-Dominio-Actualizado)
+* [Planning Poker 2da HU](Planning-Poker-2da-HU)
 
