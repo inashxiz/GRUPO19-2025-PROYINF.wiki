@@ -39,3 +39,9 @@ _Story Points: 5_
 <img width="1272" height="788" alt="Captura de pantalla 2026-05-02 234955" src="https://github.com/user-attachments/assets/375a941c-bd75-4dfa-80da-3262daa2d04d" />
 <br>
 A diferencia de la HU009, esta HU comprende una complejidad bastante mayor en su implementación, por lo que es más urgente que la empecemos a desarrollar con tiempo. Además de ello, esta HU tiene también un rol importante en la HU011, una vez el ingreso de datos financieros del usuario esté automatizado, por lo que necesitamos dar un foco importante a esta funcionalidad para asegurarnos que esté trabajando con el menor margen de error posible, y así, que la calidad del Crédito Sugerido no se vea negativamente impactado.
+
+---
+
+# Resultado
+
+En base a los _Story Points_ obtenidos por cada Historia de Usuario y la justificación de los mismos, la siguiente HU a trabajar corresponde a _**HU011: Modificación de Crédito Sugerido**_
