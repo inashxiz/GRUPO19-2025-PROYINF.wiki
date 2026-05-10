@@ -30,20 +30,22 @@
 | Campo | Detalle |
 | :--- | :--- |
 | **Caso de uso** | 003 |
-| **Descripción del test** |  |
-| **Pre - condiciones** | |
+| **Endpoint** | `/credit-info`|
+| **Descripción del test** | Verificar que el sistema recupere y despliegue correctamente la información crediticia y antecedentes del usuario autenticado. |
+| **Pre - condiciones** | Usuario registrado en la tabla users. Sesión iniciada exitosamente. Ausencia de registros asociados al RUT del usuario en la tabla antecedentes.|
 | **Pasos del test** |  |
 | **Datos de entrada** |  |
-| **Resultados esperados** | Código de estado 200 OK<br> |
+| **Resultados esperados** | Código de estado 200 OK|
 | **Post-condiciones** |  |
 
 
 | Campo | Detalle |
 | :--- | :--- |
 | **Caso de uso** | 004 |
-| **Descripción del test** |  Se verifica que el monto a solicitar ingresado se encuentre en los rangos permitidos.|
-| **Pre - condiciones** | |
-| **Pasos del test** |  |
-| **Datos de entrada** |  |
-| **Resultados esperados** | Código de estado 200 OK<br> |
+| **Endpoint** | `/credit-info`|
+| **Descripción del test** | Verificar que el sistema recupere y despliegue correctamente la información crediticia y antecedentes del usuario autenticado. |
+| **Pre - condiciones** | Usuario registrado en la tabla users. Sesión iniciada exitosamente. Ausencia de registros asociados al RUT del usuario en la tabla antecedentes.|
+| **Pasos del test** | Navegar al endpoint /credit-info después de haber creado una cuenta nueva. El sistema realiza la consulta a la base de datos para recuperar el perfil crediticio. |
+| **Datos de entrada** | RUT del usuario recién registrado (sin antecedentes). |
+| **Resultados esperados** | Código de estado 200 OK|
 | **Post-condiciones** |  |
