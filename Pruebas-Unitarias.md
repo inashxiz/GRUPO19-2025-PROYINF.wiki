@@ -26,7 +26,7 @@
 
 ### ENDPOINT CREDITINFO
 
-
+### **Caso de uso** | 003
 | Campo | Detalle |
 | :--- | :--- |
 | **Caso de uso** | 003 |
@@ -38,7 +38,7 @@
 | **Resultados esperados** | Código de estado 200 OK|
 | **Post-condiciones** |  |
 
-
+### **Caso de uso** | 004
 | Campo | Detalle |
 | :--- | :--- |
 | **Caso de uso** | 004 |
