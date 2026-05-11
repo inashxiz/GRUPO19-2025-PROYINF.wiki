@@ -7,7 +7,7 @@
 | **Descripción del test** | Verificar la aceptación del recalculo para el monto mínimo permitido para la solicitud de préstamo.|
 | **Pre - condiciones** | Usuario autenticado con sesión activa y RUT registrado en base de datos e información financier disponible en la base de datos. El servidor debe tener cargada la lógica de scoring, la cual aprueba la simulación al calcular un scoring mayor a 50. Parámetros mínimos definidos en la lógica del sistema.|
 | **Pasos del test** | Acceder al endpoint /simulation mediante una petición POST. Luego, enviar el formulario con un valor de monto en el límite inferior permitido.|
-| **Datos de entrada** |  { "monto": 500000, "cuotas": 12, "renta": 800000 }|
+| **Datos de entrada** |  { "monto": 1500000, "cuotas": 30 }|
 | **Resultados esperados** | Código de estado 200 OK. La respuesta debe renderizar la vista de resultados con el cálculo del préstamo aplicado. |
 | **Post-condiciones** | Despliegue de la tabla con resumen de simulación al usuario. |
 
@@ -20,7 +20,7 @@
 | **Descripción del test** | Verificar el comportamiento del recalculo del crédito ante un monto solicitado que supera el límite máximo de crédito.|
 | **Pre - condiciones** | Usuario autenticado con sesión activa y RUT registrado en base de datos e información financier disponible en la base de datos. El servidor debe tener cargada la lógica de scoring, la cual rechaza la simulación al calcular un scoring menor a 50. Parámetros máximos definidos en la lógica del sistema.|
 | **Pasos del test** | Acceder al endpoint /simulation mediante una petición POST. Luego, enviar el formulario con un valor de monto desproporcionado que exceda la pólitica de crédito permitido.|
-| **Datos de entrada** |  { "monto": 100.000.000.000, "cuotas": 24, "renta": 800000 }|
+| **Datos de entrada** |  { "monto": 999999999999, "cuotas": 30 }|
 | **Resultados esperados** | El sistema debe rechazar la solicitud. Código de estado 400, mostrando un mensaje de "Monto excede el máximo permitido". |
 | **Post-condiciones** | El sistema interrumpe el flujo de cálculo financiero. Se mantiene la integridad de la sesión sin generar registros de simulación erróneos. El usuario visualiza un mensaje de advertencia sobre el límite máximo excedido.|
 
