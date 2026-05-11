@@ -9,7 +9,7 @@
 | **Pasos del test** | Acceder al endpoint /simulation mediante una petición POST. Luego, enviar el formulario con un valor de monto en el límite inferior permitido.|
 | **Datos de entrada** |  { "monto": 1500000, "cuotas": 30 }|
 | **Resultados esperados** | Código de estado 200 OK. La respuesta debe renderizar la vista de resultados con el cálculo del préstamo aplicado. |
-| **HU Vinculada** | Las HU que son trabajadas son la 008 y la 011. |
+| **HU Vinculada** | Las HU que son trabajadas durante el test case son la 008 y la 011. |
 
 
 ### **Caso de uso** | 002
@@ -22,7 +22,7 @@
 | **Pasos del test** | Acceder al endpoint /simulation mediante una petición POST. Luego, enviar el formulario con un valor de monto desproporcionado que exceda la pólitica de crédito permitido.|
 | **Datos de entrada** |  { "monto": 999999999999, "cuotas": 30 }|
 | **Resultados esperados** | El sistema debe rechazar la solicitud. Código de estado 400, mostrando un mensaje de "Monto excede el máximo permitido". |
-| **Post-condiciones** | El sistema interrumpe el flujo de cálculo financiero. Se mantiene la integridad de la sesión sin generar registros de simulación erróneos. El usuario visualiza un mensaje de advertencia sobre el límite máximo excedido.|
+| **HU Vinculada** | Las HU que son trabajadas durante el test case son la 008 y la 011. |
 
 Tiempo empleado: 4 Hrs aprox.
 
@@ -38,7 +38,7 @@ Tiempo empleado: 4 Hrs aprox.
 | **Pasos del test** | Acceder al endpoint /credit-info POST. Luego enviar el formulario con el formato que se solicite revisar |
 | **Datos de entrada** | {"liquidacion": liquidacion.pdf, "cotizacion": cotizacion.pdf, "carnet": carnet.pdf, "rut": rut usuario autentificado}|
 | **Resultados esperados** | El sistema debe aceptar únicamente archivos PDF. Si se detecta un archivo distinto a PDF, el sistema debe rechazarlo o reportar error de validación.|
-| **Post-condiciones** |  |
+| **HU Vinculada** | La HU trabajada en este test case es la HU 009  |
 
 
 ### **Caso de uso** | 004
@@ -51,6 +51,6 @@ Tiempo empleado: 4 Hrs aprox.
 | **Pasos del test** | Consultar a la base de datos sobre la tabla documento utilizando el RUT del usuario autenticado y recuperar los tipos de documentos almacenados. |
 | **Datos de entrada** | RUT del usuario que se está probando. |
 | **Resultados esperados** | El sistema debe contener registros para los documentos liquidacion, cotizaciones y carnet asociados al usuario.|
-| **Post-condiciones** | |
+| **HU Vinculada** | La HU trabajada en este test case es la HU 009 |
 
 Tiempo empleado: 3 Hrs Aprox.
