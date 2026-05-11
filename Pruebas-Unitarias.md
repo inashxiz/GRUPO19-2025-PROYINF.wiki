@@ -9,7 +9,7 @@
 | **Pasos del test** | Acceder al endpoint /simulation mediante una petición POST. Luego, enviar el formulario con un valor de monto en el límite inferior permitido.|
 | **Datos de entrada** |  { "monto": 1500000, "cuotas": 30 }|
 | **Resultados esperados** | Código de estado 200 OK. La respuesta debe renderizar la vista de resultados con el cálculo del préstamo aplicado. |
-| **Post-condiciones** | Despliegue de la tabla con resumen de simulación al usuario. |
+| **HU Vinculada** | Las HU que son trabajadas son la 008 y la 011. |
 
 
 ### **Caso de uso** | 002
@@ -24,6 +24,8 @@
 | **Resultados esperados** | El sistema debe rechazar la solicitud. Código de estado 400, mostrando un mensaje de "Monto excede el máximo permitido". |
 | **Post-condiciones** | El sistema interrumpe el flujo de cálculo financiero. Se mantiene la integridad de la sesión sin generar registros de simulación erróneos. El usuario visualiza un mensaje de advertencia sobre el límite máximo excedido.|
 
+Tiempo empleado: 4 Hrs aprox.
+
 ### ENDPOINT CREDITINFO
 
 ### **Caso de uso** | 003
@@ -34,9 +36,10 @@
 | **Descripción del test** |Verificar que el sistema pueda cargar los datos del usuario autentificado y que tales datos se encuentren en el formato PDF |
 | **Pre - condiciones** | Usuario registrado en la tabla users. Sesión iniciada exitosamente. Existencia de registros asociados al RUT del usuario en la tabla documento.|
 | **Pasos del test** | Acceder al endpoint /credit-info POST. Luego enviar el formulario con el formato que se solicite revisar |
-| **Datos de entrada** | {"liquidacion": liquidacion.pdf, "cotizacion": cotizacion.txt, "carnet": carnet.pdf, "rut": rut usuario autentificado}|
-| **Resultados esperados** | Código de estado 200 OK o 302 en caso de que el formato de alguno de los documentos no sea PDF|
+| **Datos de entrada** | {"liquidacion": liquidacion.pdf, "cotizacion": cotizacion.pdf, "carnet": carnet.pdf, "rut": rut usuario autentificado}|
+| **Resultados esperados** | El sistema debe aceptar únicamente archivos PDF. Si se detecta un archivo distinto a PDF, el sistema debe rechazarlo o reportar error de validación.|
 | **Post-condiciones** |  |
+
 
 ### **Caso de uso** | 004
 | Campo | Detalle |
@@ -49,3 +52,5 @@
 | **Datos de entrada** | RUT del usuario que se está probando. |
 | **Resultados esperados** | El sistema debe contener registros para los documentos liquidacion, cotizaciones y carnet asociados al usuario.|
 | **Post-condiciones** | |
+
+Tiempo empleado: 3 Hrs Aprox.
