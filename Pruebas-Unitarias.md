@@ -32,13 +32,9 @@
 | **Caso de uso** | 003 |
 | **Endpoint** | `/credit-info`|
 | **Descripción del test** |Verificar que el sistema pueda cargar los datos del usuario autentificado y que tales datos se encuentren en el formato PDF |
-| **Pre - condiciones** | Usuario registrado en la tabla users. Sesión iniciada exitosamente. Ausencia de registros asociados al RUT del usuario en la tabla antecedentes.|
+| **Pre - condiciones** | Usuario registrado en la tabla users. Sesión iniciada exitosamente. Existencia de registros asociados al RUT del usuario en la tabla documento.|
 | **Pasos del test** | Acceder al endpoint /credit-info POST. Luego enviar el formulario con el formato que se solicite revisar |
-| **Datos de entrada** | files:
-- liquidacion.pdf
-- cot.txt
-- carnet.pdf
-rut: usuario autenticado |
+| **Datos de entrada** | {"liquidacion": liquidacion.pdf, "cotizacion": cotizacion.txt, "carnet": carnet.pdf, "rut": rut usuario autentificado}|
 | **Resultados esperados** | Código de estado 200 OK o 302 en caso de que el formato de alguno de los documentos no sea PDF|
 | **Post-condiciones** |  |
 
@@ -47,9 +43,9 @@ rut: usuario autenticado |
 | :--- | :--- |
 | **Caso de uso** | 004 |
 | **Endpoint** | `/credit-info`|
-| **Descripción del test** | Verificar que el sistema recupere y despliegue correctamente la información crediticia y antecedentes del usuario autenticado. |
-| **Pre - condiciones** | Usuario registrado en la tabla users. Sesión iniciada exitosamente. Ausencia de registros asociados al RUT del usuario en la tabla antecedentes.|
-| **Pasos del test** | Navegar al endpoint /credit-info después de haber creado una cuenta nueva. El sistema realiza la consulta a la base de datos para recuperar el perfil crediticio. |
-| **Datos de entrada** | RUT del usuario recién registrado (sin antecedentes). |
-| **Resultados esperados** | Código de estado 200 OK|
+| **Descripción del test** | Verificar que los documentos asociados al usuario autenticado se encuentren registrados correctamente en la base de datos. |
+| **Pre - condiciones** | Usuario registrado en la tabla users. Sesión iniciada exitosamente. Existencia de registros asociados al RUT del usuario en la tabla documento.|
+| **Pasos del test** | Consultar a la base de datos sobre la tabla documento utilizando el RUT del usuario autenticado y recuperar los tipos de documentos almacenados. |
+| **Datos de entrada** | RUT del usuario que se está probando. |
+| **Resultados esperados** | El sistema debe contener registros para los documentos liquidacion, cotizaciones y carnet asociados al usuario.|
 | **Post-condiciones** | |
