@@ -26,5 +26,5 @@ Los elementos trabajados son los siguientes:
 * [Planning Poker 2da HU](Planning-Poker-2da-HU)
 * [División de Tareas HU011](División-de-Tareas-HU011)
 * [Pruebas Unitarias](Pruebas-Unitarias)
-* [Concerns y Trade-Offs](Concerns-y-Trade\--Offs)
+* [Concerns y Trade-Offs](Concerns-y-Trade-Offs)
 
