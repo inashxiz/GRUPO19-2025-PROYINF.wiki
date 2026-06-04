@@ -12,11 +12,11 @@ Nuestro proyecto ya considera reglas de admisibilidad, evaluación de riesgo, sc
 
 ## 2. Interoperabilidad
 *El sistema debe integrarse con:
--DICOM/Equifax
--Firma digital
--Biometría facial
--Clave única
--Webpay*
+- DICOM/Equifax
+- Firma digital
+- Biometría facial
+- Clave única
+- Webpay*
 
 Este concern tiene un impacto directo en la experiencia completa del usuario, ya que una parte considerable del proceso depende de la operabiliad de servicios externos al nuestro. Dentro del proyecto se identifican integracioes con servicios como DICOM o equifax para la evaluación financiera, validación de identidad, Clave única, etc, que deben estar disponibles a lo largo del proceso completo para asegurar la usabilidad del sistema.
 
