@@ -27,4 +27,5 @@ Los elementos trabajados son los siguientes:
 * [División de Tareas HU011](División-de-Tareas-HU011)
 * [Pruebas Unitarias](Pruebas-Unitarias)
 * [Concerns y Trade-Offs](Concerns-y-Trade-Offs)
+* [Pruebas de Carga con Apache JMeter](Pruebas-de-Carga-con-Apache-JMeter)
 
