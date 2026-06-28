@@ -36,4 +36,4 @@
 
 
 # Observación:
-- El sistema pudo dar una respuesta de OK para todos los casos y soportar tanto cargas leves como altas de simulaciones simultaneas, incluyendo subida de archivos PDF. También se puede notar que en todos los gráficos hay un dato muy alto al inicio, esto es debido a que el servidor no está preparado para recibir respuestas, haciéndolo inestable, pero una vez ocurre la primera solicitud el sistema ya puede recibir de una manera más simple y sobretodo estable el resto de solicitudes. El resto de datos e imagenes se encuentran en la carpeta /loadtests
+- El sistema pudo dar una respuesta de OK para todos los casos y soportar tanto cargas leves como altas de simulaciones simultaneas, incluyendo subida de archivos PDF. También se puede notar que en todos los gráficos hay un dato muy alto al inicio, esto es debido a que el servidor no está preparado para recibir respuestas, haciéndolo inestable, pero una vez ocurre la primera solicitud el sistema ya puede recibir de una manera más simple y sobretodo estable el resto de solicitudes. El archivo de pruebas junto a los datos e imágenes se encuentran de forma más detallada en la carpeta /loadtests
