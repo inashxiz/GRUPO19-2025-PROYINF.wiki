@@ -28,4 +28,5 @@ Los elementos trabajados son los siguientes:
 * [Pruebas Unitarias](Pruebas-Unitarias)
 * [Concerns y Trade-Offs](Concerns-y-Trade-Offs)
 * [Pruebas de Carga con Apache JMeter](Pruebas-de-Carga-con-Apache-JMeter)
+* [Reestimación de HU](Reestimación-de-HU)
 
