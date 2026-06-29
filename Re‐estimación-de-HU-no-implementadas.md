@@ -23,7 +23,7 @@ Tal y como se ha discutido en entregas anteriores, consideramos que esta HU es u
 
 ---
 ## HU013: Modificación Dinámica de Reglas de Scoring y Crédito
-*Story Points:
+*Story Points:*
 
 ---
 # Análisis con Respecto a Primera Estimación
