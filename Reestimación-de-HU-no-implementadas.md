@@ -19,7 +19,9 @@ Tal y como se ha discutido en entregas anteriores, consideramos que esta HU es u
 
 ---
 ## HU012: Extracción de Datos
-*Story Points:*
+*Story Points:* 8
+
+Esta es la HU más importante que de las no implementadas, ya que forma parte importante de la experiencia de usuario a la que se desea llegar con el producto solicitado por el cliente. Producto de esto, y la adición de la HU013, el puntaje otorgado a esta Historia de usuario es mayor al dado originalmente, pasando de 5 puntos originalmente a 8 en esta reestimación, tomando en cuenta el trabajo que creemos que tomaría implementarla, y el hecho de que es más relevante para la experiencia del usuario final en comparación a las dos restantes.
 
 ---
 ## HU013: Modificación Dinámica de Reglas de Scoring y Crédito
