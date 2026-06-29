@@ -15,7 +15,7 @@ Para re-estimar estas historias de usuario utilizaremos la escala de Fibonacci *
 ## HU010: Verificación de Autenticidad de Documentos
 *Story Points:* 3
 
-Tal y como se ha discutido en entregas anteriores, consideramos que esta HU es una de las últimas que debería ser desarrollada, puesto que es básicamente un "filtro" que se le aplica al proceso en su totalidad, lo cual implica que otras HU, que aún no se han completado, deben estar implementadas para poder testear y desarrollar su correcto funcionamiento.
+Tal y como se ha discutido en entregas anteriores, consideramos que esta HU es una de las últimas que debería ser desarrollada, puesto que es básicamente un "filtro" que se le aplica al proceso en su totalidad, lo cual implica que otras HU, que aún no se han completado, deben estar implementadas para poder testear y desarrollar su correcto funcionamiento. Es por esta razón que sus story points se mantiene sin cambios.
 
 ---
 ## HU012: Extracción de Datos
@@ -25,7 +25,11 @@ Esta es la HU más importante que de las no implementadas, ya que forma parte im
 
 ---
 ## HU013: Modificación Dinámica de Reglas de Scoring y Crédito
-*Story Points:*
+*Story Points:* 5
+
+Si bien esta HU es relevante para un buen funcionamiento del sistema, puesto que previene interferencias directas en el código fuente del producto y permite una fácil configuración del comportamiento del sistema, consideramos que no alcanza el mismo nivel de importancia para ser desarrollada. Esto debido a que la HU012 (extracción de datos) corresponde a una funcionalidad que fue explícitamente pedida por el cliente, mientras que esta corresponde a una HU que apunta al *Quality of Life* del sistema.
+
+Esta HU fue añadida recientemente, por lo que no existe punto de comparación respecto al análisis realizado en el Hito 2.
 
 ---
 # Análisis con Respecto a Primera Estimación
