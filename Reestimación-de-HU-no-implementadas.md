@@ -33,3 +33,19 @@ Esta HU fue añadida recientemente, por lo que no existe punto de comparación r
 
 ---
 # Análisis con Respecto a Primera Estimación
+
+## HU008: Simulación con recomendación
+Puntaje original entregado: 8 Story points.
+
+Como equipo, consideramos que la estimación de esta HU fue adecueda, ya que fue, tal y como predijimos, la más compleja de implementar. Fue la que más horas de trabajo tomó y requirió la re-estructuración de ciertas partes del trabajo previo para poder realizar una implementación que satisfaciera nuestras expectativas.
+
+## HU009: Subida de documentos
+Puntaje original entregado: 2 puntos. 
+
+La estimación de esta HU también fue adecuada, ya que sabíamos de antemano que iba a ser una funcionalidad fácil de implementar y que llevaría poco tiempo. Implementarla fue fácil y rápido, por ende la estimación de 2 puntos se ve justificada respecto al trabajo realizado.
+
+## HU011: Modificación del crédito sugerido
+Puntaje original entregado: 3 puntos.
+
+La estimación para esta historia de usuario fue ligeramente inadecuada, ya que el trabajo realizado realmente se ve sobre representado por los 3 puntos otorgados en un principio. En la realidad, mucho del trabajo requerido para esta HU también era necesario para la HU008, por lo que el tiempo otorgado específicamente a la realización de esta Historia de usuario fue menor al anticipado. Comparándolo con el puntaje y el trabajo realizado para las otras historias de usuario, creemos que 2 puntos hubiese sido una puntuación más apropiada para las tareas relacionadas con la realización de esta HU.
+
